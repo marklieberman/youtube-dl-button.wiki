@@ -20,4 +20,4 @@
 reg add "HKEY_LOCAL_MACHINE\SOFTWARE\Mozilla\NativeMessagingHosts\youtube_dl_button" /ve /d "C:\Users\**username**\AppData\Roaming\youtube-dl-button-manifest.json" /f
 ```
 
-5. Install the youtube-dl-button extension for Firefox. Configure the path to youtube-dl.exe and your downloads folder in the add-on options for Youtube-DL-Button.
+5. Install the youtube-dl-button extension for Firefox. (Open about:addons and use the gear menu to select "Install from file...") After installation, configure the path to youtube-dl.exe and your downloads folder in the add-on options for Youtube-DL-Button.
