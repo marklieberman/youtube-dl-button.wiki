@@ -14,7 +14,7 @@ This addon requires a native client application to be installed. The native clie
 
 4. __Clear Job List__: Removes all completed jobs from the job list.
 
-5. __Update youtube-dl__: Not depicted is a button to update youtube-dl to the latest version. This was added in a recent version of the addon.
+A button to automatically update to the latest version of youtube-dl.exe was recently added. It is not depicted in this screenshot.
 
 <img src="images/popup2.png" height="400"/>
 
