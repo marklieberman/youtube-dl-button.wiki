@@ -4,7 +4,7 @@ This addon requires a native client application to be installed. The native clie
 
 ### Popup Guide
 
-<img src="images/popup1.png" height="400"/>
+<img src="images/popup-tab-saving.png" height="400"/>
 
 1. __Grab Buttons__: The first button sends the URL to youtube-dl. The second does the same, but overrides the format to "bestaudio" to easily download music.
 
@@ -12,12 +12,12 @@ This addon requires a native client application to be installed. The native clie
 
 3. __Job List__: The list of jobs sent to youtube-dl. The latest line of output from youtube-dl is displayed. Click the eye icon to view the complete output.
 
-4. __Clear Job List__: Removes all completed jobs from the job list.
+4. __Self-update__: Asks youtube-dl.exe to perform a self-update to the latest version.
 
-A button to automatically update to the latest version of youtube-dl.exe was recently added. It is not depicted in this screenshot.
+5. __Clear Job List__: Removes all completed jobs from the job list.
 
-<img src="images/popup2.png" height="400"/>
+<img src="images/popup-tab-switches.png" height="400"/>
 
-5. __Format Selection__: The video format to download. Uses the default value from the addon options when empty. Value is saved per-domain.
+6. __Format Selection__: The video format to download. Uses the default value from the addon options when empty. Value is saved per-domain.
 
-5. __Output Template__: The template for the filename of the saved video. Uses the default value from the addon options when empty. Value is saved per-domain.
+7. __Output Template__: The template for the filename of the saved video. Uses the default value from the addon options when empty. Value is saved per-domain.
